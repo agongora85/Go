@@ -2,14 +2,20 @@ package main
 
 import (
 	"MonitoreoArchivos/config"
+	"MonitoreoArchivos/models"
 	"MonitoreoArchivos/watcher"
+	"bufio"
+	"fmt"
 	"log"
+	"net/http"
 	"os"
 	"path/filepath"
 	"strings"
 
 	"github.com/fsnotify/fsnotify"
 )
+
+var sentencias []models.Sentencia
 
 func main() {
 	err := os.MkdirAll("logs", os.ModePerm)
@@ -35,6 +41,7 @@ func main() {
 	log.Println("Servicio iniciado")
 	log.Println("==========================")
 
+	verificarArchivo()
 	fswatcher, err := fsnotify.NewWatcher()
 
 	if err != nil {
@@ -143,7 +150,7 @@ func leerArchivosExistentes(ruta string) {
 		tamanoTotal += info.Size()
 
 		log.Printf(
-			"Existe: SI | Nombre: %s | Tamaño: %d bytes | Ruta: %s",
+			"Existe: SI | Nombre: %s | Tamaño: %d bytes | Ruta: %s | Modificado: %s",
 			info.Name(),
 			info.Size(),
 			rutaCompleta,
@@ -160,4 +167,135 @@ func leerArchivosExistentes(ruta string) {
 	log.Printf("Archvios no existentes: %d", archivosNoExistentes)
 	log.Printf("Tamaño total: %d bytes", tamanoTotal)
 	log.Println("======== FIN LISTADO ========")
+}
+
+func validarArchivos(sentencias []models.Sentencia) {
+	var total int
+	var existentes int
+	var noExistentes int
+
+	for _, sentencia := range sentencias {
+		total++
+		ruta := sentencia.URLArchivo
+		info, err := os.Stat(ruta)
+
+		if err != nil {
+			if os.IsNotExist(err) {
+				noExistentes++
+				log.Printf(
+					"[NO EXISTE] ID = %s | Documento = %s | Ruta = %s",
+					sentencia.IDSentencia,
+					sentencia.NoDocto,
+					ruta,
+				)
+			} else {
+				log.Printf(
+					"[ERROR] %s => %v",
+					ruta,
+					err,
+				)
+			}
+			continue
+		}
+
+		existentes++
+		log.Printf(
+			"[OK] ID = %s | Documento = %s | Nombre = %s | Tamaño = %d bytes | Modificado = %s",
+			sentencia.IDSentencia,
+			sentencia.NoDocto,
+			info.Name(),
+			info.Size(),
+			info.ModTime().Format("2006-01-02 15:04:05"),
+		)
+	}
+	log.Println("========== RESUMEN ============")
+	log.Printf("Total registros: %d", total)
+	log.Printf("Existentes: %d", existentes)
+	log.Printf("No existentes: %d", noExistentes)
+}
+
+func verificarArchivo() {
+	var ruta string
+	fmt.Print("Ingrese la ruta completa del archivo: ")
+	// Para el soporte de rutas largas y con espacios
+	reader := bufio.NewReader(os.Stdin)
+
+	ruta, _ = reader.ReadString('\n')
+	ruta = strings.TrimSpace(ruta)
+
+	// fmt.Scanln(&ruta)
+
+	// Si es una URL
+	if strings.HasPrefix(strings.ToLower(ruta), "http://") || strings.HasPrefix(strings.ToLower(ruta), "https://") {
+		if existeURL(ruta) {
+			fmt.Println("✅ La URL existe y es accesible")
+			log.Printf(
+				"Existe: SI | URL: %s",
+				ruta,
+			)
+		} else {
+			fmt.Println("❌ La URL no existe o no es accesible")
+			log.Printf(
+				"Existe: NO | URL: %s",
+				ruta,
+			)
+		}
+		return
+	}
+
+	// Si es una ruta física
+	info, err := os.Stat(ruta)
+	if err != nil {
+		if os.IsNotExist(err) {
+			log.Printf(
+				"Existe: NO | Ruta: %s",
+				ruta,
+			)
+			fmt.Println("❌ El archivo no existe")
+			return
+		}
+		log.Printf(
+			"Error consultando %s: %v",
+			ruta,
+			err,
+		)
+		return
+	}
+
+	fmt.Println("✅ El archivo existe")
+	log.Printf(
+		"Existe: SI | Nombre: %s | Tamaño: %d bytes | Ruta: %s | Modificado: %s",
+		info.Name(),
+		info.Size(),
+		ruta,
+		info.ModTime().Format("2006-01-02 15:04:05"),
+	)
+
+	fmt.Printf("Nombre: %s\n", info.Name())
+	fmt.Printf("Tamaño: %d bytes\n", info.Size())
+	fmt.Printf("Ruta: %s\n", ruta)
+	fmt.Printf(
+		"Modificado: %s\n",
+		info.ModTime().Format("2006-01-02 15:04:05"),
+	)
+}
+
+func existeURL(url string) bool {
+	resp, err := http.Head(url)
+	if err != nil {
+		log.Printf(
+			"Error consultando URL %s: %v",
+			url,
+			err,
+		)
+		return false
+	}
+
+	defer resp.Body.Close()
+	log.Printf(
+		"URL: %s | StatusCode: %d",
+		url,
+		resp.StatusCode,
+	)
+	return resp.StatusCode == http.StatusOK
 }
