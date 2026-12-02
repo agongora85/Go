@@ -2,6 +2,7 @@ package watcher
 
 import (
 	"log"
+	"os"
 	"path/filepath"
 	"strings"
 
@@ -20,7 +21,9 @@ func EsDocumentoValido(nombre string) bool {
 }
 
 func ProcesarEvento(event fsnotify.Event) {
+	log.Printf("Procesando evento: %s\n", event.Name)
 	if !EsDocumentoValido(event.Name) {
+		log.Printf("Archivo ignorado: %s\n", event.Name)
 		return
 	}
 
@@ -40,4 +43,12 @@ func ProcesarEvento(event fsnotify.Event) {
 	case event.Op&fsnotify.Chmod == fsnotify.Chmod:
 		log.Printf("[PERMISOS] %s\n", event.Name)
 	}
+}
+
+func ExisteArchivo(ruta string) bool {
+	info, err := os.Stat(ruta)
+	if err != nil {
+		return false
+	}
+	return !info.IsDir()
 }
