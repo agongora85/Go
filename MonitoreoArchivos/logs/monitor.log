@@ -1,68 +1,19 @@
-2026/12/02 15:05:57 ==========================
-2026/12/02 15:05:57 Servicio iniciado
-2026/12/02 15:05:57 ==========================
-2026/12/02 15:08:35 ==========================
-2026/12/02 15:08:35 Servicio iniciado
-2026/12/02 15:08:35 ==========================
-2026/12/02 15:08:39 URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/04/13/604/1144-2021-MKSOSDdp_2022_04_04_14_58_50.pdf | StatusCode: 200
-2026/12/02 15:08:39 Existe: SI | URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/04/13/604/1144-2021-MKSOSDdp_2022_04_04_14_58_50.pdf
-2026/12/02 15:08:39 Monitoreando carpeta: C:/Users/alejandro.gongora/Downloads
-2026/12/02 15:08:39 ======= ARCHIVOS EXISTENTES =======
-2026/12/02 15:08:39 Existe: SI | Nombre: DIGESTUM06003.pdf | Tamaño: 746657 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06003.pdf | Modificado: 2026-11-18 09:16:45.4704291 -0600 CST
-2026/12/02 15:08:39 Existe: SI | Nombre: DIGESTUM06010.pdf | Tamaño: 183821 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06010.pdf | Modificado: 2026-11-18 09:18:17.4398567 -0600 CST
-2026/12/02 15:08:39 Existe: SI | Nombre: DIGESTUM06035.pdf | Tamaño: 25009 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06035.pdf | Modificado: 2026-11-18 09:18:10.2744856 -0600 CST
-2026/12/02 15:08:39 Existe: SI | Nombre: DIGESTUM06056.pdf | Tamaño: 86229 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06056.pdf | Modificado: 2026-11-18 09:18:03.3274596 -0600 CST
-2026/12/02 15:08:39 Existe: SI | Nombre: prueba.docx | Tamaño: 0 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\prueba.docx | Modificado: 2026-12-02 10:46:54.9260666 -0600 CST
-2026/12/02 15:08:39 ========== RESUMEN ==========
-2026/12/02 15:08:39 Total de archivos encontrados: 20
-2026/12/02 15:08:39 Total PDF/DOC/DOCX: 5
-2026/12/02 15:08:39 Total PDF: 4
-2026/12/02 15:08:39 Total DOC: 0
-2026/12/02 15:08:39 Total DOCX: 1
-2026/12/02 15:08:39 Archivos existentes: 5
-2026/12/02 15:08:39 Archvios no existentes: 0
-2026/12/02 15:08:39 Tamaño total: 1041716 bytes
-2026/12/02 15:08:39 ======== FIN LISTADO ========
-2026/12/02 15:08:51 ==========================
-2026/12/02 15:08:51 Servicio iniciado
-2026/12/02 15:08:51 ==========================
-2026/12/02 15:08:55 URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf | StatusCode: 200
-2026/12/02 15:08:55 Existe: SI | URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf
-2026/12/02 15:08:55 Monitoreando carpeta: C:/Users/alejandro.gongora/Downloads
-2026/12/02 15:08:55 ======= ARCHIVOS EXISTENTES =======
-2026/12/02 15:08:55 Existe: SI | Nombre: DIGESTUM06003.pdf | Tamaño: 746657 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06003.pdf | Modificado: 2026-11-18 09:16:45.4704291 -0600 CST
-2026/12/02 15:08:55 Existe: SI | Nombre: DIGESTUM06010.pdf | Tamaño: 183821 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06010.pdf | Modificado: 2026-11-18 09:18:17.4398567 -0600 CST
-2026/12/02 15:08:55 Existe: SI | Nombre: DIGESTUM06035.pdf | Tamaño: 25009 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06035.pdf | Modificado: 2026-11-18 09:18:10.2744856 -0600 CST
-2026/12/02 15:08:55 Existe: SI | Nombre: DIGESTUM06056.pdf | Tamaño: 86229 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06056.pdf | Modificado: 2026-11-18 09:18:03.3274596 -0600 CST
-2026/12/02 15:08:55 Existe: SI | Nombre: prueba.docx | Tamaño: 0 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\prueba.docx | Modificado: 2026-12-02 10:46:54.9260666 -0600 CST
-2026/12/02 15:08:55 ========== RESUMEN ==========
-2026/12/02 15:08:55 Total de archivos encontrados: 20
-2026/12/02 15:08:55 Total PDF/DOC/DOCX: 5
-2026/12/02 15:08:55 Total PDF: 4
-2026/12/02 15:08:55 Total DOC: 0
-2026/12/02 15:08:55 Total DOCX: 1
-2026/12/02 15:08:55 Archivos existentes: 5
-2026/12/02 15:08:55 Archvios no existentes: 0
-2026/12/02 15:08:55 Tamaño total: 1041716 bytes
-2026/12/02 15:08:55 ======== FIN LISTADO ========
-2026/12/02 15:09:25 ==========================
-2026/12/02 15:09:25 Servicio iniciado
-2026/12/02 15:09:25 ==========================
-2026/12/02 15:09:38 Existe: SI | Nombre: consulta_de_listados.php | Tamaño: 3910 bytes | Ruta: \\Tribunal4\servicios\Servicios CASU\SOPORTE\Servicios 2026\2838\PJEY\PJEY\consulta_de_listados.php | Modificado: 2025-03-10 12:57:44
-2026/12/02 15:09:38 Monitoreando carpeta: C:/Users/alejandro.gongora/Downloads
-2026/12/02 15:09:38 ======= ARCHIVOS EXISTENTES =======
-2026/12/02 15:09:38 Existe: SI | Nombre: DIGESTUM06003.pdf | Tamaño: 746657 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06003.pdf | Modificado: 2026-11-18 09:16:45.4704291 -0600 CST
-2026/12/02 15:09:38 Existe: SI | Nombre: DIGESTUM06010.pdf | Tamaño: 183821 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06010.pdf | Modificado: 2026-11-18 09:18:17.4398567 -0600 CST
-2026/12/02 15:09:38 Existe: SI | Nombre: DIGESTUM06035.pdf | Tamaño: 25009 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06035.pdf | Modificado: 2026-11-18 09:18:10.2744856 -0600 CST
-2026/12/02 15:09:38 Existe: SI | Nombre: DIGESTUM06056.pdf | Tamaño: 86229 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\DIGESTUM06056.pdf | Modificado: 2026-11-18 09:18:03.3274596 -0600 CST
-2026/12/02 15:09:38 Existe: SI | Nombre: prueba.docx | Tamaño: 0 bytes | Ruta: C:\Users\alejandro.gongora\Downloads\prueba.docx | Modificado: 2026-12-02 10:46:54.9260666 -0600 CST
-2026/12/02 15:09:38 ========== RESUMEN ==========
-2026/12/02 15:09:38 Total de archivos encontrados: 20
-2026/12/02 15:09:38 Total PDF/DOC/DOCX: 5
-2026/12/02 15:09:38 Total PDF: 4
-2026/12/02 15:09:38 Total DOC: 0
-2026/12/02 15:09:38 Total DOCX: 1
-2026/12/02 15:09:38 Archivos existentes: 5
-2026/12/02 15:09:38 Archvios no existentes: 0
-2026/12/02 15:09:38 Tamaño total: 1041716 bytes
-2026/12/02 15:09:38 ======== FIN LISTADO ========
+2026/12/03 13:31:11 The service has not been started.
+2026/12/03 13:41:57 An instance of the service is already running.
+2026/12/03 13:44:11 URL: https://www.google.com/favicon.ico | StatusCode: 200
+2026/12/03 13:44:11 EXISTE: https://www.google.com/favicon.ico
+2026/12/03 13:51:51 Error consultando URL https://www.googlex.com/favicon.ico: Head "https://www.googlex.com/favicon.ico": dial tcp: lookup www.googlex.com: no such host
+2026/12/03 13:51:51 NO EXISTE: https://www.googlex.com/favicon.ico
+2026/12/03 13:51:55 URL: https://www.google.com/favicon.ico | StatusCode: 200
+2026/12/03 13:51:55 EXISTE: https://www.google.com/favicon.ico
+2026/12/03 13:52:17 URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf | StatusCode: 200
+2026/12/03 13:52:17 EXISTE: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf
+2026/12/03 13:59:24 URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf | StatusCode: 200
+2026/12/03 13:59:24 EXISTE: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf
+2026/12/03 14:01:48 URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf | StatusCode: 200
+2026/12/03 14:01:48 EXISTE: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf
+2026/12/03 14:01:57 URL: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf | StatusCode: 200
+2026/12/03 14:01:57 EXISTE: http://tsjweb02/Transparencia/CJ/Transparencia/2022/07/15/602/352-2020-MUSOSIdp_2022_07_15_15_11_49.pdf
+2026/12/03 14:06:22 The service has not been started.
+2026/12/03 14:36:39 An instance of the service is already running.
+2026/12/03 15:15:18 The service has not been started.
